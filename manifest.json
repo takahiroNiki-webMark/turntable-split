@@ -1,0 +1,19 @@
+{
+  "name": "turntable-split",
+  "short_name": "turntable",
+  "description": "Combines four processing effects into a single slider to recreate the warm, analog character of vinyl records",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
